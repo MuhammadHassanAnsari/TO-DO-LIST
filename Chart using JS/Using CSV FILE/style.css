@@ -1,0 +1,10 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#myChart {
+    width: 700px !important;
+    height: 450px !important;
+}   
